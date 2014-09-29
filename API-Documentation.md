@@ -1,8 +1,12 @@
-[FULLTILT.DeviceOrientation](#fulltiltdeviceorientation)
-[FULLTILT.DeviceMotion](#fulltiltdevicemotion)
-[FULLTILT.Quaternion](#fulltiltquaternion)
-[FULLTILT.RotationMatrix](#fulltiltrotationmatrix)
-[FULLTILT.Euler](#fulltilteuler)
+## Library Classes ##
+
+* [FULLTILT.DeviceOrientation](#fulltiltdeviceorientation)
+* [FULLTILT.DeviceMotion](#fulltiltdevicemotion)
+* [FULLTILT.Quaternion](#fulltiltquaternion)
+* [FULLTILT.RotationMatrix](#fulltiltrotationmatrix)
+* [FULLTILT.Euler](#fulltilteuler)
+
+---
 
 ### FULLTILT.DeviceOrientation ###
 
