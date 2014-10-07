@@ -241,7 +241,7 @@ Example:
 
 ##### .setFromEuler( [euler](#fulltilteuler) ) this #####
 
-Sets the component values of this quaternion object from the provided [Euler](#fulltilteuler) object.
+Sets the component values of this quaternion object from a ZXY-based [Euler](#fulltilteuler) object.
 
 Example:
 
@@ -359,7 +359,7 @@ Example:
 
 ##### .setFromEuler( [euler](#fulltilteuler) ) this #####
 
-Sets the component values of this rotation matrix object from the provided [Euler](#fulltilteuler) object.
+Sets the component values of this rotation matrix object from a ZXY-based [Euler](#fulltilteuler) object.
 
 Example:
 
