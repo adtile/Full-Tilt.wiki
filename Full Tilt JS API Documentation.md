@@ -1,5 +1,3 @@
-## Library Classes ##
-
 * [FULLTILT.DeviceOrientation](#fulltiltdeviceorientation)
 * [FULLTILT.DeviceMotion](#fulltiltdevicemotion)
 * [FULLTILT.Quaternion](#fulltiltquaternion)
