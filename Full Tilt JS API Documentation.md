@@ -8,9 +8,33 @@
 
 ### FULLTILT.DeviceOrientation ###
 
+#### Constructor ####
+
+##### new FULLTILT.DeviceOrientation( [ options ] ) #####
+
+Create a new `FULLTILT.DeviceOrientation` object.
+
+Arguments:
+
+* `options` - a dictionary object that accepts a `type` attribute. Set `type` to `world` for compass-based device orientation calculations and `game` for non-compass-based device orientation calculations. If no `type` is specified then the library will use whatever type is inherently supported by the current UA (optional)
+
+Returns:
+
+A new [`FULLTILT.DeviceOrientation`](#fulltiltdeviceorientation) object.
+
+Example:
+
+    // Create a new *compass-based* FULLTILT.DeviceOrientation object
+    var orientationData = new FULLTILT.DeviceOrientation( { 'type': 'world' } );
+
+or:
+
+    // Create a new *game-based* FULLTILT.DeviceOrientation object
+    var orientationData = new FULLTILT.DeviceOrientation( { 'type': 'game' } );
+
 #### Methods ####
 
-##### FULLTILT.DeviceOrientation.start( [ callback ] ) #####
+##### .start( [ callback ] ) #####
 
 Start the controller and register all required device orientation event listeners.
 
@@ -18,81 +42,81 @@ Optionally, you can pass in a JavaScript function that will be called each time 
 
 Example 1:
 
-    FULLTILT.DeviceOrientation.start();
+    orientationData.start();
 
 Example 2:
 
-    FULLTILT.DeviceOrientation.start(function() {
+    orientationData.start(function() {
       // DeviceOrientation updated
 
-      var matrix = FULLTILT.DeviceOrientation.getScreenAdjustedMatrix();
+      var matrix = orientationData.getScreenAdjustedMatrix();
 
       // Do something with rotation matrix `matrix`...
     });
 
-##### FULLTILT.DeviceOrientation.stop() #####
+##### .stop() #####
 
 Stop the controller and de-register all required device orientation event listeners
 
 Example:
 
-    FULLTILT.DeviceOrientation.stop();
+    orientationData.stop();
 
-##### FULLTILT.DeviceOrientation.getFixedFrameQuaternion() #####
+##### .getFixedFrameQuaternion() #####
 
 Return the last available device orientation as a fixed-frame [Quaternion](#fulltiltquaternion) object.
 
 Example:
 
     // Return an object of type FULLTILT.Quaternion (without screen rotation adjustments applied)
-    var quat = FULLTILT.DeviceOrientation.getFixedFrameQuaternion();
+    var quat = orientationData.getFixedFrameQuaternion();
 
-##### FULLTILT.DeviceOrientation.getScreenAdjustedQuaternion() #####
+##### .getScreenAdjustedQuaternion() #####
 
 Return the last available device orientation as a screen-adjusted [Quaternion](#fulltiltquaternion) object.
 
 Example:
 
     // Return an object of type FULLTILT.Quaternion (with screen rotation adjustments applied)
-    var quat = FULLTILT.DeviceOrientation.getScreenAdjustedQuaternion();
+    var quat = orientationData.getScreenAdjustedQuaternion();
 
-##### FULLTILT.DeviceOrientation.getFixedFrameMatrix() #####
+##### .getFixedFrameMatrix() #####
 
 Return the last available device orientation as a fixed-frame [RotationMatrix](#fulltiltrotationmatrix) object.
 
 Example:
 
     // Return an object of type FULLTILT.RotationMatrix (without screen rotation adjustments applied)
-    var matrix = FULLTILT.DeviceOrientation.getFixedFrameMatrix();
+    var matrix = orientationData.getFixedFrameMatrix();
 
-##### FULLTILT.DeviceOrientation.getScreenAdjustedMatrix() #####
+##### .getScreenAdjustedMatrix() #####
 
 Return the last available device orientation as a screen-adjusted [RotationMatrix](#fulltiltrotationmatrix) object.
 
 Example:
 
     // Return an object of type FULLTILT.RotationMatrix (with screen rotation adjustments applied)
-    var matrix = FULLTILT.DeviceOrientation.getScreenAdjustedMatrix();
+    var matrix = orientationData.getScreenAdjustedMatrix();
 
-##### FULLTILT.DeviceOrientation.getFixedFrameEuler() #####
+##### .getFixedFrameEuler() #####
 
 Return the last available device orientation as a fixed-frame [Euler](#fulltilteuler) object.
 
 Example:
 
     // Return an object of type FULLTILT.Euler (without screen rotation adjustments applied)
-    var angles = FULLTILT.DeviceOrientation.getFixedFrameEuler();
+    var angles = orientationData.getFixedFrameEuler();
 
-##### FULLTILT.DeviceOrientation.getScreenAdjustedEuler() #####
+##### .getScreenAdjustedEuler() #####
 
 Return the last available device orientation as a screen-adjusted [Euler](#fulltilteuler) object.
 
 Example:
 
     // Return an object of type FULLTILT.Euler (with screen rotation adjustments applied)
-    var angles = FULLTILT.DeviceOrientation.getScreenAdjustedEuler();
+    var angles = orientationData.getScreenAdjustedEuler();
 
-##### FULLTILT.DeviceOrientation.isAbsolute() #####
+##### .isAbsolute() #####
 
 Returns `true` if the device orientation is reporting to be compass-orientated otherwise return `false` to suggest that the device orientation returned is arbitrarily (non-compass) oriented.
 
@@ -101,22 +125,37 @@ At present iOS device orientation should always return `false` while Android dev
 Example:
 
     // Check if the data is aligned to a real-world compass bearing
-    var isCompassOriented = FULLTILT.DeviceOrientation.isAbsolute();
+    var isCompassOriented = orientationData.isAbsolute();
 
-##### FULLTILT.DeviceOrientation.getLastRawEventData() #####
+##### .getLastRawEventData() #####
 
 Return the last available original (unprocessed, non-screen-adjusted) device orientation event data provided by the web browser.
 
 Example:
 
     // Return the original raw deviceorientation event object
-    var deviceOrientationEvent = FULLTILT.DeviceOrientation.getLastRawEventData();
+    var deviceOrientationEvent = orientationData.getLastRawEventData();
 
 ### FULLTILT.DeviceMotion ###
 
+#### Constructor ####
+
+##### new FULLTILT.DeviceOrientation() #####
+
+Create a new `FULLTILT.DeviceMotion` object.
+
+Returns:
+
+A new [`FULLTILT.DeviceMotion`](#fulltiltdevicemotion) object.
+
+Example:
+
+    // Create a new FULLTILT.DeviceMotion object
+    var motionData = new FULLTILT.DeviceMotion();
+
 #### Methods ####
 
-##### FULLTILT.DeviceMotion.start( [ callback ] ) #####
+##### .start( [ callback ] ) #####
 
 Start the controller and register all required device motion event listeners.
 
@@ -124,58 +163,58 @@ Optionally, you can pass in a JavaScript function that will be called each time 
 
 Example 1:
 
-    FULLTILT.DeviceMotion.start();
+    motionData.start();
 
 Example 2:
 
-    FULLTILT.DeviceMotion.start(function() {
+    motionData.start(function() {
       // DeviceMotion updated
 
-      var acc = FULLTILT.DeviceMotion.getScreenAdjustedAcceleration();
+      var acc = motionData.getScreenAdjustedAcceleration();
 
       // Do something with `acc`...
     });
 
-##### FULLTILT.DeviceMotion.stop() #####
+##### .stop() #####
 
 Stop the controller and de-register all required device motion event listeners
 
 Example:
 
-    FULLTILT.DeviceMotion.stop();
+    motionData.stop();
 
-##### FULLTILT.DeviceMotion.getScreenAdjustedAcceleration() #####
+##### .getScreenAdjustedAcceleration() #####
 
 Return the last available screen-adjusted acclerometer values.
 
 Example:
 
-    var acc = FULLTILT.DeviceMotion.getScreenAdjustedAcceleration();
+    var acc = motionData.getScreenAdjustedAcceleration();
 
-##### FULLTILT.DeviceMotion.getScreenAdjustedAccelerationIncludingGravity() #####
+##### .getScreenAdjustedAccelerationIncludingGravity() #####
 
 Return the last available screen-adjusted acclerometer values including gravity components.
 
 Example:
 
-    var accGrav = FULLTILT.DeviceMotion.getScreenAdjustedAccelerationIncludingGravity();
+    var accGrav = motionData.getScreenAdjustedAccelerationIncludingGravity();
 
-##### FULLTILT.DeviceMotion.getScreenAdjustedRotationRate() #####
+##### .getScreenAdjustedRotationRate() #####
 
 Return the last available screen-adjusted rotation rate values.
 
 Example:
 
-    var rotRate = FULLTILT.DeviceMotion.getScreenAdjustedRotationRate();
+    var rotRate = motionData.getScreenAdjustedRotationRate();
 
-##### FULLTILT.DeviceMotion.getLastRawEventData() #####
+##### .getLastRawEventData() #####
 
 Return the last available original (non-screen-adjusted) device motion event data provided by the web browser.
 
 Example:
 
     // Return the original raw devicemotion event object
-    var deviceMotionEvent = FULLTILT.DeviceMotion.getLastRawEventData();
+    var deviceMotionEvent = motionData.getLastRawEventData();
 
 ### FULLTILT.Quaternion ###
 
