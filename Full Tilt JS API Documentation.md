@@ -140,7 +140,7 @@ Example:
 
 #### Constructor ####
 
-##### new FULLTILT.DeviceOrientation() #####
+##### new FULLTILT.DeviceMotion() #####
 
 Create a new `FULLTILT.DeviceMotion` object.
 
