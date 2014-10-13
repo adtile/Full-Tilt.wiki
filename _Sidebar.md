@@ -1,1 +1,1 @@
-[**View Full Tilt repository**](https://github.com/richtr/Full-Tilt)
+[**Go to Full Tilt repository**](https://github.com/richtr/Full-Tilt)
