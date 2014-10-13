@@ -17,7 +17,7 @@ The root FULLTILT API object.
 
 Obtain a new Promise object for Device Orientation Events. 
 
-If this Promise object is resolved then the current platform supports Device Orientation Events and a `FULLTILT.DeviceOrientation` object is provided in the resolved Promise function.
+If this Promise object is resolved then the current platform supports Device Orientation Events and a [`FULLTILT.DeviceOrientation`]((#fulltiltdeviceorientation)) object is provided in the resolved Promise function.
 
 If this Promise object is rejected then the current platform does not support Device Orientation Events and an error string is provided in the rejected Promise function.
 
@@ -50,7 +50,7 @@ Example:
 
 Obtain a new Promise object for Device Motion Events. 
 
-If this Promise object is resolved then the current platform supports Device Motion Events and a `FULLTILT.DeviceMotion` object is provided in the resolved Promise function.
+If this Promise object is resolved then the current platform supports Device Motion Events and a [`FULLTILT.DeviceMotion`](#fulltiltdevicemotion) object is provided in the resolved Promise function.
 
 If this Promise object is rejected then the current platform does not support Device Motion Events and an error string is provided in the rejected Promise function.
 
@@ -85,9 +85,9 @@ Example:
 
 ##### new FULLTILT.DeviceOrientation( [ options ] ) #####
 
-Create a new `FULLTILT.DeviceOrientation` object. 
+Create a new [`FULLTILT.DeviceOrientation`](#fulltiltdeviceorientation) object. 
 
-However, it is highly recommended to obtain new `FULLTILT.DeviceOrientation` objects via `FULLTILT.getDeviceOrientation( [options] )` instead.
+However, it is highly recommended to obtain new `FULLTILT.DeviceOrientation` objects via [`FULLTILT.getDeviceOrientation( [options] )`](#fulltiltgetdeviceorientation--options--) instead.
 
 Arguments:
 
@@ -217,9 +217,9 @@ Example:
 
 ##### new FULLTILT.DeviceMotion() #####
 
-Create a new `FULLTILT.DeviceMotion` object.
+Create a new [`FULLTILT.DeviceMotion`](#fulltiltdevicemotion) object.
 
-However, it is highly recommended to obtain new `FULLTILT.DeviceMotion` objects via `FULLTILT.getDeviceMotion( [options] )` instead.
+However, it is highly recommended to obtain new `FULLTILT.DeviceMotion` objects via [`FULLTILT.getDeviceMotion( [options] )`](#fulltiltgetdevicemotion--options--) instead.
 
 Returns:
 
