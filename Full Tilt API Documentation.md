@@ -111,7 +111,9 @@ or:
 
 ##### .start( [ callback ] ) #####
 
-Start the controller and register all required device orientation event listeners.
+Start the controller and register all required device orientation event listeners. 
+
+If this [`FULLTILT.DeviceOrientation`](#fulltiltdeviceorientation) object was created via the [FULLTILT.getDeviceOrientation( [ options ] )](#fulltiltgetdeviceorientation--options--) function then this method will be called automatically and does not need to be manually re-invoked.
 
 Optionally, you can pass in a JavaScript function that will be called each time a new DeviceOrientation event is fired by the current browser.
 
@@ -243,6 +245,8 @@ Example:
 ##### .start( [ callback ] ) #####
 
 Start the controller and register all required device motion event listeners.
+
+If this [`FULLTILT.DeviceMotion`](#fulltiltdevicemotion) object was created via the [FULLTILT.getDeviceMotion( [ options ] )](#fulltiltgetdevicemotion--options--) function then this method will be called automatically and does not need to be manually re-invoked.
 
 Optionally, you can pass in a JavaScript function that will be called each time a new DeviceMotion event is fired by the current browser.
 
