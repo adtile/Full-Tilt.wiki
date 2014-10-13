@@ -136,6 +136,10 @@ Stop the controller and de-register all required device orientation event listen
 Example:
 
     orientationData.stop();
+    
+##### .listen( [ callback ] ) #####
+
+An alias of [`.start( [callback] )`](#start--callback--).
 
 ##### .getFixedFrameQuaternion() #####
 
@@ -259,6 +263,10 @@ Stop the controller and de-register all required device motion event listeners
 Example:
 
     motionData.stop();
+    
+##### .listen( [ callback ] ) #####
+
+An alias of [`.start( [callback] )`](#start--callback---1).
 
 ##### .getScreenAdjustedAcceleration() #####
 
