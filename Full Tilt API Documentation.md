@@ -219,11 +219,15 @@ Example:
 
 #### Constructor ####
 
-##### new FULLTILT.DeviceMotion() #####
+##### new FULLTILT.DeviceMotion( [ options ] ) #####
 
 Create a new [`FULLTILT.DeviceMotion`](#fulltiltdevicemotion) object.
 
 However, it is highly recommended to obtain new `FULLTILT.DeviceMotion` objects via [`FULLTILT.getDeviceMotion( [options] )`](#fulltiltgetdevicemotion--options--) instead.
+
+Arguments:
+
+* `options` - a dictionary object. This is a placeholder argument as currently no options are provided for creating new `FULLTILT.DeviceMotion` objects (optional)
 
 Returns:
 
