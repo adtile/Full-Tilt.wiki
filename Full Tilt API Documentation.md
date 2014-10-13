@@ -1,3 +1,4 @@
+* [FULLTILT](#fulltilt)
 * [FULLTILT.DeviceOrientation](#fulltiltdeviceorientation)
 * [FULLTILT.DeviceMotion](#fulltiltdevicemotion)
 * [FULLTILT.Quaternion](#fulltiltquaternion)
@@ -6,13 +7,87 @@
 
 ---
 
+### FULLTILT ###
+
+The root FULLTILT API object.
+
+#### Methods ####
+
+##### FULLTILT.getDeviceOrientation( [ options ] ) #####
+
+Obtain a new Promise object for Device Orientation Events. 
+
+If this Promise object is resolved then the current platform supports Device Orientation Events and a `FULLTILT.DeviceOrientation` object is provided in the resolved Promise function.
+
+If this Promise object is rejected then the current platform does not support Device Orientation Events and an error string is provided in the rejected Promise function.
+
+Arguments:
+
+* `options` - a dictionary object that accepts a `type` attribute. Set `type` to `world` for compass-based device orientation calculations and `game` for non-compass-based device orientation calculations. If no `type` is specified then the library will use whatever type is inherently supported by the current UA (optional)
+
+Returns:
+
+A new Promise object.
+
+Example:
+
+    var promise = FULLTILT.getDeviceOrientation({'type': 'world'});
+    
+    promise
+      .then(
+        function(deviceOrientation) {
+          // Use `deviceOrientation` object to interact with device orientation sensors
+        }
+      ).catch(
+        function(message) {
+          // Device Orientation Events are not supported
+      
+          // Implement manual fallback controls instead...
+        }
+      );
+
+##### FULLTILT.getDeviceMotion( [ options ] ) #####
+
+Obtain a new Promise object for Device Motion Events. 
+
+If this Promise object is resolved then the current platform supports Device Motion Events and a `FULLTILT.DeviceMotion` object is provided in the resolved Promise function.
+
+If this Promise object is rejected then the current platform does not support Device Motion Events and an error string is provided in the rejected Promise function.
+
+Arguments:
+
+* `options` - a dictionary object. This is a placeholder argument as currently no options are provided for creating new FULLTILT.DeviceMotion objects (optional)
+
+Returns:
+
+A new Promise object.
+
+Example:
+
+    var promise = FULLTILT.getDeviceMotion();
+    
+    promise
+      .then(
+        function(deviceMotion) {
+          // Use `deviceMotion` object to interact with device motion sensors
+        }
+      ).catch(
+        function(message) {
+          // Device Motion Events are not supported
+      
+          // Implement manual fallback controls instead...
+        }
+      );
+
 ### FULLTILT.DeviceOrientation ###
 
 #### Constructor ####
 
 ##### new FULLTILT.DeviceOrientation( [ options ] ) #####
 
-Create a new `FULLTILT.DeviceOrientation` object.
+Create a new `FULLTILT.DeviceOrientation` object. 
+
+However, it is highly recommended to obtain new `FULLTILT.DeviceOrientation` objects via `FULLTILT.getDeviceOrientation( [options] )` instead.
 
 Arguments:
 
@@ -143,6 +218,8 @@ Example:
 ##### new FULLTILT.DeviceMotion() #####
 
 Create a new `FULLTILT.DeviceMotion` object.
+
+However, it is highly recommended to obtain new `FULLTILT.DeviceMotion` objects via `FULLTILT.getDeviceMotion( [options] )` instead.
 
 Returns:
 
