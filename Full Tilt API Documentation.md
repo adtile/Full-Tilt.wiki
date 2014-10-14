@@ -23,7 +23,7 @@ If this Promise object is rejected then the current platform does not support De
 
 Arguments:
 
-* `options` - a dictionary object that accepts a `type` attribute. Set `type` to `world` for compass-based device orientation calculations and `game` for non-compass-based device orientation calculations. If no `type` is specified then the library will use whatever type is inherently supported by the current UA (optional)
+* `options` - an optional object to override the default [`FULLTILT.DeviceOrientation`](#fulltiltdeviceorientation) object creation settings. Set `type` to `world` for compass-based device orientation calculations and `game` for non-compass-based device orientation calculations. If no `type` is specified then the library will use whatever type is inherently supported by the current UA (`world` for Android-based browsers, `game` for iOS-based browsers).
 
 Returns:
 
@@ -56,7 +56,7 @@ If this Promise object is rejected then the current platform does not support De
 
 Arguments:
 
-* `options` - a dictionary object. This is a placeholder argument as currently no options are provided for creating new FULLTILT.DeviceMotion objects (optional)
+* `options` - an optional object to override the default [`FULLTILT.DeviceMotion`](#fulltiltdevicemotion) object creation settings. This is a placeholder argument as currently no options are provided for creating new [`FULLTILT.DeviceMotion`](#fulltiltdevicemotion) objects.
 
 Returns:
 
