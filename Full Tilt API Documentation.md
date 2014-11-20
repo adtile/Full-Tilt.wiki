@@ -143,6 +143,20 @@ Example:
 
 An alias of [`.start( [callback] )`](#start--callback--).
 
+##### .isAvailable( attribute ) #####
+
+Returns `true` if the requested `attribute` is available from the platform, otherwise this returns `false`.
+
+Available `attribute` values are as follows:
+
+* `.ALPHA`
+* `.BETA`
+* `.GAMMA`
+
+Example:
+
+    orientationData.isAvailable(orientationData.ALPHA); // true or false
+
 ##### .getFixedFrameQuaternion() #####
 
 Return the last available device orientation as a fixed-frame [Quaternion](#fulltiltquaternion) object.
@@ -275,6 +289,30 @@ Example:
 ##### .listen( [ callback ] ) #####
 
 An alias of [`.start( [callback] )`](#start--callback---1).
+
+##### .isAvailable( attribute ) #####
+
+Returns `true` if the requested `attribute` is available from the platform, otherwise this returns `false`.
+
+Available `attribute` values are as follows:
+
+* `.ACCELERATION_X`
+* `.ACCELERATION_Y`
+* `.ACCELERATION_Z`
+* `.ACCELERATION_INCLUDING_GRAVITY_X`
+* `.ACCELERATION_INCLUDING_GRAVITY_Y`
+* `.ACCELERATION_INCLUDING_GRAVITY_Z`
+* `.ROTATION_RATE_ALPHA`
+* `.ROTATION_RATE_BETA`
+* `.ROTATION_RATE_GAMMA`
+
+Example 1:
+
+    motionData.isAvailable(motionData.ACCELERATION_INCLUDING_GRAVITY_X); // true or false
+
+Example 2:
+
+    motionData.isAvailable(motionData.ROTATION_RATE_GAMMA); // true or false
 
 ##### .getScreenAdjustedAcceleration() #####
 
